@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-29T13:18:52.347822+00:00",
+  "events": [
+    {
+      "id": "20270124T162052Z-1@sportlink.com",
+      "start": "2027-01-09T10:00:00+01:00",
+      "title": "Pernix J19-KIOS (N) J14",
+      "location": "De Zijl Paramaribostraat 66 2315VK LEIDEN",
+      "description": "B4-blauw Bl4-43",
+      "home": false
+    },
+    {
+      "id": "20270124T162053Z-1@sportlink.com",
+      "start": "2027-01-16T09:00:00+01:00",
+      "title": "Madjoe J14-KIOS (N) J14",
+      "location": "Blaashal Madjoe Dome Waardlaan 16 2231NA RIJNSBURG",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": false
+    },
+    {
+      "id": "20270124T162049Z-1@sportlink.com",
+      "start": "2027-01-23T11:30:00+01:00",
+      "title": "KIOS (N) J14-GG/OICTS.com J21",
+      "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": true
+    },
+    {
+      "id": "20270124T162054Z-1@sportlink.com",
+      "start": "2027-01-30T11:10:00+01:00",
+      "title": "TOP (S) J29-KIOS (N) J14",
+      "location": "De Korf Sportdreef 8 2171KM SASSENHEIM",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": false
+    },
+    {
+      "id": "20270124T162050Z-1@sportlink.com",
+      "start": "2027-02-06T11:30:00+01:00",
+      "title": "KIOS (N) J14-TOP (S) J29",
+      "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": true
+    },
+    {
+      "id": "20270124T162051Z-1@sportlink.com",
+      "start": "2027-02-13T11:30:00+01:00",
+      "title": "KIOS (N) J14-Madjoe J14",
+      "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": true
+    },
+    {
+      "id": "20270124T162055Z-1@sportlink.com",
+      "start": "2027-02-20T14:25:00+01:00",
+      "title": "GG/OICTS.com J21-KIOS (N) J14",
+      "location": "Groen-Geelhal De Drie Morgen 2 1531SJ WORMER",
+      "description": "B4-blauw (2) Bl4-057",
+      "home": false
+    }
+  ]
+}
