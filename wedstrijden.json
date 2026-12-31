@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T12:53:56.233291+00:00",
+  "updatedAt": "2026-12-31T13:11:50.970992+00:00",
   "events": [
     {
-      "id": "20270202T061750Z-1@sportlink.com",
+      "id": "20270224T230232Z-1@sportlink.com",
       "start": "2027-01-09T10:00:00+01:00",
       "title": "Pernix J19-KIOS (N) J14",
       "location": "De Zijl Paramaribostraat 66 2315VK LEIDEN",
@@ -10,7 +10,7 @@
       "home": false
     },
     {
-      "id": "20270202T061751Z-1@sportlink.com",
+      "id": "20270224T230233Z-1@sportlink.com",
       "start": "2027-01-16T09:00:00+01:00",
       "title": "Madjoe J14-KIOS (N) J14",
       "location": "Blaashal Madjoe Dome Waardlaan 16 2231NA RIJNSBURG",
@@ -18,7 +18,7 @@
       "home": false
     },
     {
-      "id": "20270202T061747Z-1@sportlink.com",
+      "id": "20270224T230229Z-1@sportlink.com",
       "start": "2027-01-23T11:30:00+01:00",
       "title": "KIOS (N) J14-GG/OICTS.com J21",
       "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
@@ -26,7 +26,7 @@
       "home": true
     },
     {
-      "id": "20270202T061752Z-1@sportlink.com",
+      "id": "20270224T230234Z-1@sportlink.com",
       "start": "2027-01-30T11:10:00+01:00",
       "title": "TOP (S) J29-KIOS (N) J14",
       "location": "De Korf Sportdreef 8 2171KM SASSENHEIM",
@@ -34,7 +34,7 @@
       "home": false
     },
     {
-      "id": "20270202T061748Z-1@sportlink.com",
+      "id": "20270224T230230Z-1@sportlink.com",
       "start": "2027-02-06T11:30:00+01:00",
       "title": "KIOS (N) J14-TOP (S) J29",
       "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
@@ -42,7 +42,7 @@
       "home": true
     },
     {
-      "id": "20270202T061749Z-1@sportlink.com",
+      "id": "20270224T230231Z-1@sportlink.com",
       "start": "2027-02-13T11:30:00+01:00",
       "title": "KIOS (N) J14-Madjoe J14",
       "location": "Estafette Helsinkilaan 1 2152KG NIEUW-VENNEP",
@@ -50,7 +50,7 @@
       "home": true
     },
     {
-      "id": "20270202T061753Z-1@sportlink.com",
+      "id": "20270224T230235Z-1@sportlink.com",
       "start": "2027-02-20T14:25:00+01:00",
       "title": "GG/OICTS.com J21-KIOS (N) J14",
       "location": "Groen-Geelhal De Drie Morgen 2 1531SJ WORMER",
